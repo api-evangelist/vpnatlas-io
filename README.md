@@ -64,23 +64,112 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-VPN Atlas provides an independent guide to VPN services, offering honest comparisons for streaming, gaming, privacy, travel, and remote work. The site uses verifiable facts without inventing speeds, prices, or ratings, helping users choose the right VPN for their needs.
+VPN Atlas provides an independent guide to VPN services, offering honest comparisons for streaming, gaming, privacy, travel, and remote work. The site uses verifiable facts without inventing speeds, prices, or ratings, helping users choose the right VPN for their needs. It aggregates data from provider disclosures, independent audits, and user reports to present transparent, up‑to‑date information, and it clearly marks affiliate relationships while maintaining editorial independence.
 
-**Areas:** Company
+**Areas:** Company · VPN · Comparison · Privacy · Streaming
 
 ## VPN Atlas on APIs.io
 
 Everything profiled for VPN Atlas is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/vpnatlas-io/](https://apis.io/providers/vpnatlas-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (4)
+
+- [VPN Atlas Data API](https://apis.io/apis/vpnatlas-io/vpnatlas-io-data-api/) — The Data API from VPN Atlas, for data.
+- [VPN Atlas Index.json API](https://apis.io/apis/vpnatlas-io/vpnatlas-io-index-json-api/) — The Index.json API from VPN Atlas, for index.json.
+- [VPN Atlas Travel Advice.json API](https://apis.io/apis/vpnatlas-io/vpnatlas-io-travel-advice-json-api/) — The Travel Advice.json API from VPN Atlas, for travel advice.json.
+- [VPN Atlas VPN Atlas Data API](https://apis.io/apis/vpnatlas-io/vpnatlas-io-vpn-atlas-data-api-api/) — The VPN Atlas Data API API from VPN Atlas, for vpn atlas data api.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [VPN Atlas Agentic Access](https://apis.io/agentic-access/vpnatlas-io/vpnatlas-io-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Vpnatlas Io Context](https://apis.io/jsonld/vpnatlas-io/vpnatlas-io-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [VPN Atlas API Rules](https://apis.io/rules/vpnatlas-io/vpnatlas-io-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [VPN Atlas Domain Security](https://apis.io/security/vpnatlas-io/vpnatlas-io-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [VPN Atlas Plans Pricing](https://apis.io/plans/vpnatlas-io/vpnatlas-io-plans-pricing/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://vpnatlas.io/)
+- [Documentation](https://vpnatlas.io/guides/)
+- [API reference](https://vpnatlas.io/llms.txt)
+- [Terms of service](https://vpnatlas.io/terms/)
+- [Privacy policy](https://vpnatlas.io/privacy/)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/vpnatlas-io/](https://apis.io/providers/vpnatlas-io/).
+**Kin Score 39.9** — developing · rubric 0.30.0 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 75.0 |
+| Contract quality | 47.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 16.7 |
+| Access clarity | 40.0 |
+
+**Agent readiness 25.6** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/vpnatlas-io/](https://apis.io/providers/vpnatlas-io/).
 
 ## How this profile is made
 
